@@ -4,4 +4,4 @@
 
 附註:可能有些公司會有某些職缺不提供sponsorship的狀況
 * [Oneflare](https://www.oneflare.com.au/)
-*[Canva](https://www.canva.com/)
+* [Canva](https://www.canva.com/)
