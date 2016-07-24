@@ -7,5 +7,5 @@
 
 * [[好用資源]]
 
-## 提供457 sponsorship 公司
+## 提供457 sponsorship 公司列表
 
